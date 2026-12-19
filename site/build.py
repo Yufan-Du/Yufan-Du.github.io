@@ -80,6 +80,28 @@ def render_authors(authors, me):
     return ", ".join(parts)
 
 
+def bibtex(p):
+    """BibTeX entry for one publication, built from its content.json fields."""
+    authors = " and ".join(a.rstrip("*") for a in p["authors"])
+    if p.get("arxiv"):
+        fields = [("title", "{" + p["title"] + "}"), ("author", authors),
+                  ("journal", "arXiv preprint arXiv:" + p["arxiv"]), ("year", str(p["year"]))]
+        kind = "article"
+    else:
+        fields = [("title", "{" + p["title"] + "}"), ("author", authors),
+                  ("booktitle", p.get("booktitle") or p["venueFull"])]
+        if p.get("pages"):
+            fields.append(("pages", p["pages"].replace("-", "--")))
+        if p.get("publisher"):
+            fields.append(("publisher", p["publisher"]))
+        fields.append(("year", str(p["year"])))
+        if p.get("doi"):
+            fields.append(("doi", p["doi"]))
+        kind = "inproceedings"
+    body = ",\n".join(f"  {k} = {{{v}}}" for k, v in fields)
+    return f"@{kind}{{{p['id']},\n{body}\n}}"
+
+
 def render_publications(pubs, me):
     pubs = sorted(pubs, key=lambda p: (-int(p["year"]), p["venue"]))
     any_star = any(a.endswith("*") for p in pubs for a in p["authors"])
@@ -93,8 +115,9 @@ def render_publications(pubs, me):
             )
             year_open = p["year"]
         title = esc(p["title"])
-        if p.get("pdf"):
-            title = f'<a href="{esc(p["pdf"])}">{title}</a>'
+        link = p.get("pdf") or (f'https://doi.org/{p["doi"]}' if p.get("doi") else "")
+        if link:
+            title = f'<a href="{esc(link)}">{title}</a>'
         meta = [f'<span>{esc(p["venue"])}</span>']
         if p.get("area"):
             meta.append(f'<span class="area">{esc(p["area"])}</span>')
@@ -102,6 +125,11 @@ def render_publications(pubs, me):
             meta.append(f'<span class="award">{esc(p["award"])}</span>')
         if p.get("pdf"):
             meta.append(f'<a href="{esc(p["pdf"])}">pdf</a>')
+        if p.get("arxiv"):
+            meta.append(f'<a href="https://arxiv.org/abs/{esc(p["arxiv"])}">arXiv</a>')
+        if p.get("doi"):
+            meta.append(f'<a href="https://doi.org/{esc(p["doi"])}">doi</a>')
+        meta.append(f'<button type="button" class="cite" data-bib="{esc(bibtex(p)).replace("{", "&#123;").replace("}", "&#125;")}">cite</button>')
         out.append(
             f'      <article class="pub">\n'
             f'        <h3 class="t">{title}</h3>\n'

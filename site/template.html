@@ -344,28 +344,8 @@ section { margin-top: clamp(2.6rem, 7vh, 4.2rem); }
 }
 .pub:hover::before { width: 1.1rem; opacity: .8; }
 .pub:hover::after { opacity: .8; }
-/* the quip — one honest sentence, only for those who linger */
-.pub .q {
-  margin: 0;
-  max-height: 0;
-  overflow: hidden;
-  opacity: 0;
-  font-style: italic;
-  font-size: .88em;
-  color: var(--ink-faint);
-  transition: max-height .32s ease, opacity .32s ease .06s, margin .32s ease;
-}
-.pub:hover .q, .pub:focus-within .q { max-height: 3.6em; opacity: 1; margin-top: .28rem; }
-.pub .q .lot {
-  font-family: var(--mono);
-  font-style: normal;
-  font-size: .78em;
-  letter-spacing: .08em;
-  color: var(--copper);
-}
 .pub .m .award { transition: text-shadow .25s ease; }
 .pub:hover .m .award { text-shadow: 0 0 9px color-mix(in srgb, var(--copper) 55%, transparent); }
-@media (hover: none) { .pub .q { max-height: none; opacity: 1; margin-top: .28rem; } }
 .pub .a { margin: .16rem 0 0; color: var(--ink-soft); font-size: .93em; }
 .pub .a b { font-weight: 600; color: var(--ink); }
 .pub .m {
@@ -381,6 +361,33 @@ section { margin-top: clamp(2.6rem, 7vh, 4.2rem); }
 .pub .m .area::before { content: '◦ '; color: var(--copper); }
 .pub .m a { text-decoration: none; color: inherit; border-bottom: 1px solid var(--hairline); }
 .pub .m a:hover { color: var(--copper); border-color: var(--copper); }
+.pub .m .cite {
+  font: inherit; letter-spacing: inherit; color: inherit;
+  background: none; border: 0; border-bottom: 1px solid var(--hairline);
+  padding: 0; cursor: pointer;
+}
+.pub .m .cite:hover { color: var(--copper); border-color: var(--copper); }
+/* BibTeX dialog */
+dialog.bib {
+  width: min(40rem, calc(100vw - 2rem));
+  border: 1px solid var(--hairline); border-radius: 6px;
+  background: var(--paper-high); color: var(--ink);
+  padding: 1.1rem 1.2rem 1rem;
+  box-shadow: 0 12px 40px rgba(0,0,0,.18);
+}
+dialog.bib::backdrop { background: rgba(20,16,12,.35); }
+dialog.bib pre {
+  margin: 0; max-height: 60vh; overflow: auto;
+  font-family: var(--mono); font-size: .74rem; line-height: 1.55;
+  white-space: pre-wrap; word-break: break-word;
+}
+dialog.bib .row { display: flex; justify-content: flex-end; gap: 1rem; margin-top: .9rem; }
+dialog.bib button {
+  font-family: var(--mono); font-size: .72rem; letter-spacing: .05em;
+  background: none; color: var(--ink-soft); cursor: pointer;
+  border: 1px solid var(--hairline); border-radius: 4px; padding: .3rem .8rem;
+}
+dialog.bib button:hover { color: var(--copper); border-color: var(--copper); }
 .eqnote { font-size: .78em; color: var(--ink-faint); font-style: italic; }
 
 /* experience */
@@ -557,8 +564,27 @@ footer .dot-admin { border: none; color: inherit; cursor: pointer; }
 </footer>
 
 </div>
+<dialog class="bib" id="bib" aria-label="BibTeX citation">
+  <pre id="bib-text"></pre>
+  <div class="row"><button type="button" id="bib-copy">copy</button><button type="button" id="bib-close">close</button></div>
+</dialog>
 <script>
 (function () {
+  /* cite buttons open the BibTeX dialog */
+  var dlg = document.getElementById('bib'), pre = document.getElementById('bib-text'),
+      copy = document.getElementById('bib-copy');
+  document.querySelectorAll('.pub .cite').forEach(function (b) {
+    b.addEventListener('click', function () {
+      pre.textContent = b.getAttribute('data-bib');
+      copy.textContent = 'copy';
+      dlg.showModal();
+    });
+  });
+  copy.addEventListener('click', function () {
+    navigator.clipboard.writeText(pre.textContent).then(function () { copy.textContent = 'copied'; });
+  });
+  document.getElementById('bib-close').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
   var seq = 'chip', buf = '';
   addEventListener('keydown', function (e) {
     if (e.target !== document.body) return;

@@ -104,7 +104,9 @@
       "year": 2027,
       "award": "",
       "pdf": "",
-      "area": "compilers & architecture"
+      "area": "compilers & architecture",
+      "booktitle": "Proceedings of the IEEE International Symposium on High-Performance Computer Architecture (HPCA)",
+      "publisher": "IEEE"
     },
     {
       "id": "pan2026quad",
@@ -120,8 +122,12 @@
       "venueFull": "ACM/IEEE Design Automation Conference",
       "year": 2026,
       "award": "Best Paper Nominee",
-      "pdf": "",
-      "area": "physical design"
+      "pdf": "uploads/QuadGradient_dac26.pdf",
+      "area": "physical design",
+      "doi": "10.1145/3770743.3804047",
+      "booktitle": "Proceedings of the 63rd ACM/IEEE Design Automation Conference",
+      "pages": "1-7",
+      "publisher": "ACM"
     },
     {
       "id": "du2025physicalopt",
@@ -137,7 +143,11 @@
       "year": 2025,
       "award": "",
       "pdf": "uploads/DiffPhyOpt_iccad25.pdf",
-      "area": "physical design"
+      "area": "physical design",
+      "doi": "10.1109/iccad66269.2025.11240839",
+      "booktitle": "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)",
+      "pages": "1-9",
+      "publisher": "IEEE"
     },
     {
       "id": "du2025addressing",
@@ -157,7 +167,11 @@
       "year": 2025,
       "award": "Honorable Mention Paper Award",
       "pdf": "uploads/ISEDA25_DiffSizing.pdf",
-      "area": "physical design"
+      "area": "physical design",
+      "doi": "10.1109/iseda65950.2025.11100319",
+      "booktitle": "2025 International Symposium of Electronics Design Automation (ISEDA)",
+      "pages": "375-380",
+      "publisher": "IEEE"
     },
     {
       "id": "du2024fusion",
@@ -174,7 +188,11 @@
       "year": 2024,
       "award": "Best Paper Nominee",
       "pdf": "uploads/fusionsizericcad-24.pdf",
-      "area": "physical design"
+      "area": "physical design",
+      "doi": "10.1145/3676536.3676670",
+      "booktitle": "Proceedings of the 43rd IEEE/ACM International Conference on Computer-Aided Design",
+      "pages": "1-9",
+      "publisher": "ACM"
     },
     {
       "id": "guo2024heteroexcept",
@@ -195,7 +213,11 @@
       "year": 2024,
       "award": "",
       "pdf": "uploads/ICCAD_2024_heteroexcepticc.pdf",
-      "area": "CPU–GPU systems"
+      "area": "CPU–GPU systems",
+      "doi": "10.1145/3676536.3676651",
+      "booktitle": "Proceedings of the 43rd IEEE/ACM International Conference on Computer-Aided Design",
+      "pages": "1-9",
+      "publisher": "ACM"
     },
     {
       "id": "du2024powpredict",
@@ -215,7 +237,83 @@
       "year": 2024,
       "award": "",
       "pdf": "uploads/227_Camera_Ready_Paper.pdf",
-      "area": "ML × EDA"
+      "area": "ML × EDA",
+      "doi": "10.1145/3649329.3657349",
+      "booktitle": "Proceedings of the 61st ACM/IEEE Design Automation Conference",
+      "pages": "1-6",
+      "publisher": "ACM"
+    },
+    {
+      "id": "nie2024hybrid",
+      "title": "A Hybrid Multi-Agent Conversational Recommender System with LLM and Search Engine in E-commerce",
+      "authors": [
+        "Guangtao Nie",
+        "Rong Zhi",
+        "Xiaofan Yan",
+        "Yufan Du",
+        "Xiangyang Zhang",
+        "Jianwei Chen",
+        "Mi Zhou",
+        "Hongshen Chen",
+        "Tianhao Li",
+        "Ziguang Cheng",
+        "Sulong Xu",
+        "Jinghe Hu"
+      ],
+      "venue": "RecSys 2024",
+      "venueFull": "ACM Conference on Recommender Systems",
+      "year": 2024,
+      "award": "",
+      "pdf": "",
+      "area": "multi-agent LLM systems",
+      "doi": "10.1145/3640457.3688061",
+      "booktitle": "18th ACM Conference on Recommender Systems",
+      "pages": "745-747",
+      "publisher": "ACM"
+    },
+    {
+      "id": "dai2026osworldscience",
+      "title": "OSWorld-Science: A Benchmark of Computer Use Agents for Learning and Using Scientific Software",
+      "authors": [
+        "Dingyuan Dai",
+        "Heli Qi",
+        "Lei Liu",
+        "Yinxi Li",
+        "Baiding Chen",
+        "Zijun Dou",
+        "Qingcheng Zeng",
+        "Qi Kang",
+        "Oliver Sun",
+        "Eric Wang",
+        "Bo Zhou",
+        "Haixin Wang",
+        "Yufan Du",
+        "Shi Bo",
+        "Ruihan Lin",
+        "Mengqi Yuan",
+        "Dunjie Lu",
+        "Steven Dillmann",
+        "Yiming Shi",
+        "Tina Su",
+        "Amy Xin",
+        "Minghao Liu",
+        "Xi Wang",
+        "Xu Huang",
+        "Ge Zhang",
+        "Pengyu Nie",
+        "Zhen Yang",
+        "Jie Tang",
+        "Juanzi Li",
+        "Weihao Xuan",
+        "Tianyu Liu"
+      ],
+      "venue": "arXiv 2026",
+      "venueFull": "arXiv preprint",
+      "year": 2026,
+      "award": "",
+      "pdf": "https://arxiv.org/pdf/2609.39903",
+      "area": "computer-use agents",
+      "arxiv": "2609.39903"
     }
   ],
   "experience": [
