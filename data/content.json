@@ -324,7 +324,7 @@
       "location": "San Jose, CA",
       "start": "2026-06",
       "end": "2026-10",
-      "note": "Kernel optimization on AWS Trainium (1.6× speedup); multi-agent LLM serving (2.5× lower latency)."
+      "note": "Kernel optimization on AWS Trainium (1.6× speedup); multi-node, multi-GPU LLM serving (2.5× lower latency)."
     },
     {
       "role": "Undergraduate Research Intern",
