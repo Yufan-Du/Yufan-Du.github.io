@@ -62,10 +62,6 @@
   "news": [
     {
       "date": "2026-12",
-      "text": "Our paper <em>ChipFactory</em> on capturing chip design at scale was accepted to ICLR 2027."
-    },
-    {
-      "date": "2026-12",
       "text": "Our paper <em>STEP</em> on composable performance modeling for multi-engine NPUs was accepted to HPCA 2027."
     },
     {
