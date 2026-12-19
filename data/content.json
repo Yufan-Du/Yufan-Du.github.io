@@ -2,7 +2,7 @@
   "meta": {
     "name": "Yufan Du",
     "title": "Yufan Du — PhD Student, UCLA Computer Science",
-    "description": "Yufan Du is a PhD student at UCLA advised by Jason Cong, working on domain-specific accelerators, compilers, and LLM serving systems.",
+    "description": "Yufan Du is a PhD student at UCLA advised by Jason Cong, working on LLM serving systems, multi-agent LLM systems, and compilers for AI accelerators.",
     "email": "nbsdyf@hotmail.com",
     "scholar": "https://scholar.google.com/citations?user=dnFEx_AAAAAJ",
     "github": "https://github.com/Yufan-Du",
@@ -18,14 +18,14 @@
     "advisor": "Jason Cong",
     "advisorUrl": "https://vast.cs.ucla.edu/people/faculty/jason-cong",
     "paragraphs": [
-      "I am a first-year PhD student in Computer Science at <a href=\"https://ucla.edu/\">UCLA</a>, advised by Prof. <a href=\"https://vast.cs.ucla.edu/people/faculty/jason-cong\">Jason Cong</a> in the <a href=\"https://vast.cs.ucla.edu/\">VAST lab</a>. I work on the layer where hardware and software meet: domain-specific accelerators, the compilers that target them, and the systems that serve large language models.",
+      "Since 2025, I have been a PhD student in Computer Science at <a href=\"https://ucla.edu/\">UCLA</a>, advised by Prof. <a href=\"https://vast.cs.ucla.edu/people/faculty/jason-cong\">Jason Cong</a> in the <a href=\"https://vast.cs.ucla.edu/\">VAST lab</a>. I work on efficient LLM systems end to end: serving agentic and multi-agent workflows, matching each task to the right model and experts, and compiling kernels for AI accelerators.",
       "Before UCLA, I studied applied physics and computer science at <a href=\"https://english.pku.edu.cn/\">Peking University</a>, where I worked on differentiable optimization for chip physical design — teaching gradient descent to place and size logic gates. I also spent a summer at UT Austin with Prof. <a href=\"https://users.ece.utexas.edu/~dpan/\">David Z. Pan</a>'s group working on gate sizing."
     ],
     "interests": [
-      "Domain-specific accelerators",
-      "Compilers",
       "LLM serving systems",
-      "ML for systems"
+      "Multi-agent LLM systems",
+      "Task-aware LLM training & routing",
+      "ML compilers for AI accelerators"
     ],
     "portraits": [
       {
@@ -59,13 +59,11 @@
       }
     ]
   },
-  "route": [
-    "applied physics",
-    "chip physical design",
-    "compilers & architecture",
-    "LLM serving systems"
-  ],
   "news": [
+    {
+      "date": "2026-12",
+      "text": "Our paper <em>STEP</em> on composable performance modeling for multi-engine NPUs was accepted to HPCA 2027."
+    },
     {
       "date": "2026-06",
       "text": "Our DAC 2026 paper on quad-gradient gate sizing was nominated for <em>Best Paper</em>."
@@ -92,6 +90,23 @@
     }
   ],
   "publications": [
+    {
+      "id": "du2027step",
+      "title": "Composable Performance Modeling for Coupled Program Transformation and Kernel Scheduling on Multi-Engine NPUs",
+      "authors": [
+        "Yufan Du",
+        "Chengyue Wang",
+        "Zifan He",
+        "Jason Cong"
+      ],
+      "venue": "HPCA 2027",
+      "venueFull": "IEEE International Symposium on High-Performance Computer Architecture",
+      "year": 2027,
+      "award": "",
+      "pdf": "",
+      "area": "compilers & architecture",
+      "quip": "on an NPU the schedule is part of the kernel, so we judge every transformation by the schedule it enables"
+    },
     {
       "id": "pan2026quad",
       "title": "Disentangled Differentiable Timing-Power Co-Optimization with Quad-Gradient Gate Sizing",
@@ -217,7 +232,7 @@
       "orgUrl": "https://aws.amazon.com/",
       "location": "San Jose, CA",
       "start": "2026-06",
-      "end": "",
+      "end": "2026-10",
       "note": "Multi-node, multi-GPU LLM serving optimization."
     },
     {
@@ -254,14 +269,5 @@
   ],
   "footer": {
     "colophon": "Set in Newsreader. No trackers, no frameworks, one JSON file."
-  },
-  "now": {
-    "updated": "2026-07",
-    "items": [
-      "Spending the summer at AWS in San Jose, making multi-node, multi-GPU LLM serving faster.",
-      "Thinking about the gap between what the model wants and what the silicon gives — and whether compilers or serving systems should close it.",
-      "Back to <a href=\"https://vast.cs.ucla.edu/\">UCLA VAST</a> in the fall for year two of the PhD.",
-      "Off hours: chasing coastlines and cable cars — the homepage portrait rotates through the evidence."
-    ]
   }
 }

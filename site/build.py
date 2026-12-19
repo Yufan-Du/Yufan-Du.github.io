@@ -287,8 +287,9 @@ def main():
     (OUT / "index.html").write_text(out)
     (OUT / "CNAME").write_text("yufandu.com\n")
     (OUT / ".nojekyll").write_text("")
-    (OUT / "now").mkdir()
-    (OUT / "now" / "index.html").write_text(render_now_page(c))
+    if c.get("now"):
+        (OUT / "now").mkdir()
+        (OUT / "now" / "index.html").write_text(render_now_page(c))
     shutil.copytree(SITE / "assets", OUT / "assets")
     shutil.copytree(SITE / "uploads", OUT / "uploads")
     if (SITE / "admin").exists():
