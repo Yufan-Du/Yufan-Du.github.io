@@ -104,8 +104,7 @@
       "year": 2027,
       "award": "",
       "pdf": "",
-      "area": "compilers & architecture",
-      "quip": "on an NPU the schedule is part of the kernel, so we judge every transformation by the schedule it enables"
+      "area": "compilers & architecture"
     },
     {
       "id": "pan2026quad",
@@ -122,8 +121,7 @@
       "year": 2026,
       "award": "Best Paper Nominee",
       "pdf": "",
-      "area": "physical design",
-      "quip": "teaching timing and power to stop fighting over the same gates"
+      "area": "physical design"
     },
     {
       "id": "du2025physicalopt",
@@ -139,8 +137,7 @@
       "year": 2025,
       "award": "",
       "pdf": "uploads/DiffPhyOpt_iccad25.pdf",
-      "area": "physical design",
-      "quip": "the thesis statement: chip physical design as one differentiable program"
+      "area": "physical design"
     },
     {
       "id": "du2025addressing",
@@ -160,8 +157,7 @@
       "year": 2025,
       "award": "Honorable Mention Paper Award",
       "pdf": "uploads/ISEDA25_DiffSizing.pdf",
-      "area": "physical design",
-      "quip": "where gradient descent trips on discrete gates — and how we smoothed the floor"
+      "area": "physical design"
     },
     {
       "id": "du2024fusion",
@@ -178,8 +174,7 @@
       "year": 2024,
       "award": "Best Paper Nominee",
       "pdf": "uploads/fusionsizericcad-24.pdf",
-      "area": "physical design",
-      "quip": "placement and sizing were always optimized as strangers; we fused them"
+      "area": "physical design"
     },
     {
       "id": "guo2024heteroexcept",
@@ -200,8 +195,7 @@
       "year": 2024,
       "award": "",
       "pdf": "uploads/ICCAD_2024_heteroexcepticc.pdf",
-      "area": "CPU–GPU systems",
-      "quip": "timing exceptions look hopelessly sequential — until you split them across CPU and GPU"
+      "area": "CPU–GPU systems"
     },
     {
       "id": "du2024powpredict",
@@ -221,8 +215,7 @@
       "year": 2024,
       "award": "",
       "pdf": "uploads/227_Camera_Ready_Paper.pdf",
-      "area": "ML × EDA",
-      "quip": "predicting post-layout power before the layout exists"
+      "area": "ML × EDA"
     }
   ],
   "experience": [

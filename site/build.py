@@ -84,7 +84,7 @@ def render_publications(pubs, me):
     pubs = sorted(pubs, key=lambda p: (-int(p["year"]), p["venue"]))
     any_star = any(a.endswith("*") for p in pubs for a in p["authors"])
     out, year_open = [], None
-    for seq, p in enumerate(pubs):
+    for p in pubs:
         if p["year"] != year_open:
             if year_open is not None:
                 out.append("    </div>\n  </div>")
@@ -95,13 +95,6 @@ def render_publications(pubs, me):
         title = esc(p["title"])
         if p.get("pdf"):
             title = f'<a href="{esc(p["pdf"])}">{title}</a>'
-        quip = ""
-        if p.get("quip"):
-            conf, _, yr = p["venue"].rpartition(" ")
-            lot = f"LOT YFD-{int(yr) % 100:02d}{chr(65 + seq % 26)}·{conf.upper().replace(' ', '')}"
-            quip = (
-                f'\n        <p class="q"><span class="lot">{esc(lot)}</span> — {esc(p["quip"])}</p>'
-            )
         meta = [f'<span>{esc(p["venue"])}</span>']
         if p.get("area"):
             meta.append(f'<span class="area">{esc(p["area"])}</span>')
@@ -113,7 +106,7 @@ def render_publications(pubs, me):
             f'      <article class="pub">\n'
             f'        <h3 class="t">{title}</h3>\n'
             f'        <p class="a">{render_authors(p["authors"], me)}</p>\n'
-            f'        <p class="m">{"".join(meta)}</p>{quip}\n'
+            f'        <p class="m">{"".join(meta)}</p>\n'
             f"      </article>"
         )
     if year_open is not None:
