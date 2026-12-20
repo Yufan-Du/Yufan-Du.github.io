@@ -344,10 +344,9 @@
       "venueFull": "arXiv preprint",
       "year": 2026,
       "award": "",
-      "pdf": "",
+      "pdf": "https://arxiv.org/pdf/2611.26472",
       "area": "RTL simulation",
-      "preprint": true,
-      "arxiv": ""
+      "arxiv": "2611.26472"
     },
     {
       "id": "dai2026osworldscience",
