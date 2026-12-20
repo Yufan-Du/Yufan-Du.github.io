@@ -306,6 +306,50 @@
       "publisher": "ACM"
     },
     {
+      "id": "du2026symbiosys",
+      "title": "SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity",
+      "authors": [
+        "Yufan Du",
+        "Yuhang Du",
+        "Chengxuan Wang",
+        "Zishen Wan",
+        "Shan Yu",
+        "Xuanfei Ren",
+        "Zifan He",
+        "Zijian Ding",
+        "Blaise Tine",
+        "Jason Cong"
+      ],
+      "venue": "arXiv 2026",
+      "venueFull": "arXiv preprint",
+      "year": 2026,
+      "award": "",
+      "pdf": "",
+      "area": "LLM serving systems",
+      "preprint": true,
+      "arxiv": ""
+    },
+    {
+      "id": "wang2026foldsim",
+      "title": "FoldSim: Scaling Cycle-Exact RTL Simulation with Hierarchical Folding and Static Scheduling",
+      "authors": [
+        "Chengxuan Wang",
+        "Nikhil Rout",
+        "Yang-gon Kim",
+        "Jacob Leigh",
+        "Yufan Du",
+        "Blaise Tine"
+      ],
+      "venue": "arXiv 2026",
+      "venueFull": "arXiv preprint",
+      "year": 2026,
+      "award": "",
+      "pdf": "",
+      "area": "RTL simulation",
+      "preprint": true,
+      "arxiv": ""
+    },
+    {
       "id": "dai2026osworldscience",
       "title": "OSWorld-Science: A Benchmark of Computer Use Agents for Learning and Using Scientific Software",
       "authors": [

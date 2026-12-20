@@ -83,9 +83,10 @@ def render_authors(authors, me):
 def bibtex(p):
     """BibTeX entry for one publication, built from its content.json fields."""
     authors = " and ".join(a.rstrip("*") for a in p["authors"])
-    if p.get("arxiv"):
+    if p.get("arxiv") or p.get("preprint"):
+        journal = "arXiv preprint" + (" arXiv:" + p["arxiv"] if p.get("arxiv") else "")
         fields = [("title", "{" + p["title"] + "}"), ("author", authors),
-                  ("journal", "arXiv preprint arXiv:" + p["arxiv"]), ("year", str(p["year"]))]
+                  ("journal", journal), ("year", str(p["year"]))]
         kind = "article"
     else:
         fields = [("title", "{" + p["title"] + "}"), ("author", authors),
